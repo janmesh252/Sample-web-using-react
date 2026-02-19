@@ -1,0 +1,120 @@
+.testi {
+    background: var(--surface);
+}
+
+.testi__cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.testi__card {
+    cursor: pointer;
+    transition: transform .25s, border-color .25s, box-shadow .25s;
+    display: flex;
+    flex-direction: column;
+    gap: .9rem;
+    opacity: .6;
+    scale: .98;
+}
+
+.testi__card.active {
+    opacity: 1;
+    scale: 1;
+    border-color: rgba(124, 108, 252, 0.5);
+    box-shadow: var(--shadow-glow);
+}
+
+.testi__stars {
+    display: flex;
+    gap: .2rem;
+}
+
+.testi__text {
+    color: var(--muted2);
+    font-size: .95rem;
+    line-height: 1.75;
+    font-style: italic;
+}
+
+.testi__author {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    margin-top: auto;
+}
+
+.testi__avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: .85rem;
+    flex-shrink: 0;
+}
+
+.testi__name {
+    font-weight: 700;
+    font-size: .9rem;
+}
+
+.testi__role {
+    font-size: .8rem;
+    color: var(--muted);
+}
+
+.testi__nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem;
+}
+
+.testi__btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--surface2);
+    border: 1px solid var(--border2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text);
+    cursor: pointer;
+    transition: border-color .2s, background .2s;
+}
+
+.testi__btn:hover {
+    border-color: var(--primary);
+    background: rgba(124, 108, 252, 0.1);
+}
+
+.testi__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    background: var(--border2);
+    transition: background .2s, transform .2s;
+}
+
+.testi__dot.active {
+    background: var(--primary);
+    transform: scale(1.4);
+}
+
+@media (max-width: 700px) {
+    .testi__cards {
+        grid-template-columns: 1fr;
+    }
+
+    .testi__card:not(.active) {
+        display: none;
+    }
+}

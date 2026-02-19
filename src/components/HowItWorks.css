@@ -1,0 +1,77 @@
+.hiw {
+    position: relative;
+    overflow: hidden;
+    background: var(--surface);
+}
+
+.hiw-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    position: relative;
+}
+
+.hiw-step {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 2rem;
+    position: relative;
+    transition: transform .25s, border-color .25s;
+}
+
+.hiw-step:hover {
+    transform: translateY(-4px);
+    border-color: rgba(124, 108, 252, 0.4);
+}
+
+.hiw-step__num {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    background: var(--grad);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: .75rem;
+    line-height: 1;
+}
+
+.hiw-step__title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: .6rem;
+}
+
+.hiw-step__desc {
+    color: var(--muted2);
+    font-size: .9rem;
+    line-height: 1.65;
+    margin-bottom: 1rem;
+}
+
+.hiw-step__pts {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: .45rem;
+}
+
+.hiw-step__pts li {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: .85rem;
+    color: var(--muted2);
+}
+
+.hiw-connector {
+    display: none;
+    /* hidden – connector shown via grid gap */
+}
+
+@media (max-width: 800px) {
+    .hiw-grid {
+        grid-template-columns: 1fr;
+    }
+}
